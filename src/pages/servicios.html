@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios de Gastroenterología - Instituto Médico Marinelli</title>
+  <meta name="description" content="Servicios especializados de gastroenterología con el Dr. Carlos Marinelli. Endoscopias, colonoscopias y tratamientos digestivos.">
+  
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+
+  <style>
+    .service-detail {
+      background: white;
+      padding: 2.5rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-md);
+      border-left: 5px solid var(--secondary-color);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-detail:hover {
+      transform: translateX(8px);
+      box-shadow: var(--shadow-lg);
+      border-left-color: var(--primary-color);
+    }
+
+    .service-detail h3 {
+      color: var(--dark-color);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .service-detail ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .service-detail li {
+      padding: 0.7rem 0 0.7rem 2rem;
+      position: relative;
+      color: #666;
+      line-height: 1.8;
+    }
+
+    .service-detail li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--secondary-color);
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+
+    .service-detail p {
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-lg">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-heartbeat"></i> Instituto <span>Marinelli</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="especialidades.html">Especialidades</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctores.html">Doctores</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="testimonios.html">Testimonios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-appointment ms-lg-2 mt-2 mt-lg-0" href="citas.html">
+              <i class="fas fa-calendar-check"></i> Agendar Cita
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="py-5" style="background: linear-gradient(135deg, rgba(13, 110, 253, 0.08) 0%, rgba(0, 168, 204, 0.04) 100%);">
+    <div class="container-lg text-center">
+      <h1 class="display-5 fw-900 text-dark mb-3">
+        <i class="fas fa-microscope"></i> Servicios de Gastroenterología
+      </h1>
+      <p class="lead text-muted" style="max-width: 600px; margin: 0 auto;">
+        Servicios especializados en salud digestiva con la máxima calidad y tecnología avanzada
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-5">
+    <div class="container-lg">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <!-- Detailed Services -->
+          <div class="service-detail">
+            <h3><i class="fas fa-microscope" style="color: var(--secondary-color); margin-right: 1rem;"></i>Endoscopía Digestiva Alta</h3>
+            <p>Procedimiento diagnóstico que permite visualizar el esófago, estómago y duodeno utilizando un endoscopio flexible de última generación.</p>
+            <ul>
+              <li>Diagnóstico de gastritis y úlceras</li>
+              <li>Detección de reflujo gastroesofágico</li>
+              <li>Biopsia de tejidos sospechosos</li>
+              <li>Tratamiento de sangrados digestivos</li>
+              <li>Extracción de cuerpos extraños</li>
+            </ul>
+          </div>
+
+          <div class="service-detail">
+            <h3><i class="fas fa-circle-nodes" style="color: var(--secondary-color); margin-right: 1rem;"></i>Colonoscopía</h3>
+            <p>Examen visual del colon y recto para detectar anomalías, pólipos o signos de enfermedades intestinales.</p>
+            <ul>
+              <li>Screening de cáncer colorrectal</li>
+              <li>Detección y extirpación de pólipos</li>
+              <li>Diagnóstico de colitis y enfermedad inflamatoria</li>
+              <li>Evaluación de sangrado digestivo bajo</li>
+              <li>Biopsia de lesiones sospechosas</li>
+            </ul>
+          </div>
+
+          <div class="service-detail">
+            <h3><i class="fas fa-capsules" style="color: var(--secondary-color); margin-right: 1rem;"></i>Cápsula Endoscópica</h3>
+            <p>Tecnología innovadora que utiliza una cápsula con cámara para visualizar el intestino delgado en su totalidad.</p>
+            <ul>
+              <li>Evaluación del intestino delgado</li>
+              <li>Detección de sangrado oculto</li>
+              <li>Diagnóstico de enfermedad de Crohn</li>
+              <li>Identificación de tumores del intestino delgado</li>
+              <li>Evaluación de dolor abdominal crónico</li>
+            </ul>
+          </div>
+
+          <div class="service-detail">
+            <h3><i class="fas fa-syringe" style="color: var(--secondary-color); margin-right: 1rem;"></i>Gastroscopía Terapéutica</h3>
+            <p>Procedimientos endoscópicos terapéuticos para tratar condiciones del tracto gastrointestinal superior.</p>
+            <ul>
+              <li>Cauterización de úlceras sangrantes</li>
+              <li>Ligadura de varices esofágicas</li>
+              <li>Dilatación de estenosis esofágicas</li>
+              <li>Escleroterapia</li>
+              <li>Colocación de stents esofágicos</li>
+            </ul>
+          </div>
+
+          <div class="service-detail">
+            <h3><i class="fas fa-waveform-lines" style="color: var(--secondary-color); margin-right: 1rem;"></i>Ultrasonografía Digestiva</h3>
+            <p>Estudio por imágenes de órganos digestivos utilizando ondas ultrasónicas para evaluación no invasiva.</p>
+            <ul>
+              <li>Evaluación de hígado y vesícula biliar</li>
+              <li>Diagnóstico de pancreatitis</li>
+              <li>Detección de cálculos biliares</li>
+              <li>Evaluación del bazo y órganos adyacentes</li>
+              <li>Seguimiento de lesiones abdominales</li>
+            </ul>
+          </div>
+
+          <div class="service-detail">
+            <h3><i class="fas fa-circle-exclamation" style="color: var(--secondary-color); margin-right: 1rem;"></i>CPRE (Colangiopancreatografía Retrógrada)</h3>
+            <p>Procedimiento combinado de endoscopía y radiología para diagnosticar y tratar problemas de vías biliares y pancreáticas.</p>
+            <ul>
+              <li>Extracción de cálculos en conducto biliar</li>
+              <li>Alivio de obstrucciones pancreáticas</li>
+              <li>Drenaje de pseudoquistes pancreáticos</li>
+              <li>Colocación de stents biliares</li>
+              <li>Tratamiento de pancreatitis obstructiva</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="col-lg-4">
+          <!-- CTA Card -->
+          <div class="bg-primary-gradient text-white rounded-lg p-4 mb-4 shadow" style="border-radius: var(--border-radius);">
+            <h4 class="fw-800 mb-3">
+              <i class="fas fa-calendar-check"></i> ¿Necesitas una Cita?
+            </h4>
+            <p class="mb-3">Nuestros especialistas están listos para atenderte. Agenda tu cita online o contáctanos directamente.</p>
+            <a href="citas.html" class="btn btn-light w-100 fw-600 mb-2">
+              <i class="fas fa-calendar-check"></i> Agendar Cita
+            </a>
+            <a href="https://wa.me/1555123467" class="btn btn-outline-light w-100 fw-600" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+
+          <!-- Info Card -->
+          <div class="card border-0 shadow-md rounded-lg">
+            <div class="card-body p-4">
+              <h5 class="fw-800 text-dark mb-3">
+                <i class="fas fa-info-circle"></i> Información Importante
+              </h5>
+              
+              <div class="d-flex gap-3 mb-3">
+                <div style="color: var(--secondary-color); font-size: 1.5rem; flex-shrink: 0;">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <strong class="text-dark">Horarios:</strong>
+                  <p class="text-muted small mb-0">Lun-Vie: 8:00 - 18:00</p>
+                  <p class="text-muted small mb-0">Sab: 9:00 - 14:00</p>
+                </div>
+              </div>
+              
+              <div class="d-flex gap-3">
+                <div style="color: var(--secondary-color); font-size: 1.5rem; flex-shrink: 0;">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div>
+                  <strong class="text-dark">Emergencias:</strong>
+                  <p class="text-muted small mb-0">+1 (555) 123-4567</p>
+                  <p class="text-muted small mb-0">24/7 disponible</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container-lg">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3><i class="fas fa-heartbeat"></i> Instituto Marinelli</h3>
+          <p>Dedicados a proporcionar servicios médicos de calidad superior con un enfoque integral en la salud de nuestros pacientes.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Enlaces Rápidos</h3>
+          <a href="index.html">Inicio</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="especialidades.html">Especialidades</a>
+          <a href="doctores.html">Nuestros Doctores</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="footer-section">
+          <h3>Información de Contacto</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123, Ciudad</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> info@marinelli.com</p>
+          <p><i class="fas fa-clock"></i> Lun-Vie: 8:00-18:00</p>
+        </div>
+        <div class="footer-section">
+          <h3>Horarios</h3>
+          <p><strong>Consultas:</strong></p>
+          <p>Lunes a Viernes: 8:00 - 18:00</p>
+          <p>Sábado: 9:00 - 14:00</p>
+          <p><strong>Emergencias:</strong></p>
+          <p>24 horas, 7 días a la semana</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Instituto Médico Marinelli. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/1555123467" class="whatsapp-float" target="_blank" title="Contáctanos por WhatsApp" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+
+</html>

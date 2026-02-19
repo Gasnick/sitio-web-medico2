@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendar Cita con Dr. Marinelli - Gastroenterología</title>
+  <meta name="description" content="Agenda tu cita con el Dr. Carlos Marinelli, especialista en Gastroenterología. Consultas rápidas y profesionales.">
+  
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+
+  <style>
+    .appointment-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .step {
+      text-align: center;
+    }
+
+    .step-number {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0 auto 1rem;
+    }
+
+    .step h3 {
+      color: var(--dark-color);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .step p {
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-lg">
+      <a class="navbar-brand" href="../pages/index.html">
+        <i class="fas fa-heartbeat"></i> Instituto <span>Marinelli</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="especialidades.html">Especialidades</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctores.html">Nuestros Doctores</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="testimonios.html">Testimonios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-appointment ms-lg-2 mt-2 mt-lg-0 active" href="citas.html" aria-current="page">Agendar Cita</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="py-5" style="background: linear-gradient(135deg, rgba(13, 110, 253, 0.1) 0%, rgba(0, 168, 204, 0.05) 100%);">
+    <div class="container-lg text-center">
+      <h1 class="display-5 fw-900 text-dark mb-3">
+        <i class="fas fa-calendar-check"></i> Agendar Cita Médica
+      </h1>
+      <p class="lead text-muted" style="max-width: 600px; margin: 0 auto;">
+        Reserva tu cita con el Dr. Carlos Marinelli de forma rápida y sencilla
+      </p>
+    </div>
+  </section>
+
+  <!-- Appointment Process -->
+  <section class="py-4">
+    <div class="container-lg">
+      <h2 class="text-center text-dark fw-900 mb-5">Proceso Simple en 3 Pasos</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4 text-center">
+          <div class="mb-3">
+            <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; margin: 0 auto;">
+              1
+            </div>
+          </div>
+          <h4 class="fw-700 text-dark">Completa el Formulario</h4>
+          <p class="text-muted">Proporciona tus datos personales y selecciona la fecha y hora deseada</p>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center">
+          <div class="mb-3">
+            <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; margin: 0 auto;">
+              2
+            </div>
+          </div>
+          <h4 class="fw-700 text-dark">Confirma tu Cita</h4>
+          <p class="text-muted">Revisa los detalles y acepta los términos de la consulta</p>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center">
+          <div class="mb-3">
+            <div style="width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; margin: 0 auto;">
+              3
+            </div>
+          </div>
+          <h4 class="fw-700 text-dark">Llega 15 Minutos Antes</h4>
+          <p class="text-muted">Preséntate en nuestro consultorio con tu documentación</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Form -->
+  <section style="background: linear-gradient(135deg, rgba(13, 110, 253, 0.05) 0%, rgba(0, 168, 204, 0.05) 100%); padding: 4rem 0;">
+    <div class="container-lg">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div style="background: white; padding: 3rem; border-radius: 8px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);">
+            <h3 style="color: var(--dark-color); font-weight: 700; margin-bottom: 2rem;">Formulario de Cita</h3>
+            
+            <form id="appointmentForm">
+              <!-- Personal Information -->
+              <div style="background: linear-gradient(135deg, rgba(13, 110, 253, 0.05) 0%, rgba(0, 168, 204, 0.05) 100%); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+                <h5 style="color: var(--dark-color); font-weight: 700; margin-bottom: 1.5rem;">Información Personal</h5>
+                
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="apptName">Nombre Completo *</label>
+                      <input type="text" class="form-control" id="apptName" name="name" required>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="apptEmail">Correo Electrónico *</label>
+                      <input type="email" class="form-control" id="apptEmail" name="email" required>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="apptPhone">Teléfono *</label>
+                      <input type="tel" class="form-control" id="apptPhone" name="phone" required>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="apptDate">Fecha de Nacimiento *</label>
+                      <input type="date" class="form-control" id="apptDate" name="birthdate" required>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="apptId">Cédula o Pasaporte *</label>
+                  <input type="text" class="form-control" id="apptId" name="id" required>
+                </div>
+              </div>
+
+              <!-- Appointment Details -->
+              <div style="background: linear-gradient(135deg, rgba(13, 110, 253, 0.05) 0%, rgba(0, 168, 204, 0.05) 100%); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+                <h5 style="color: var(--dark-color); font-weight: 700; margin-bottom: 1.5rem;">Detalles de la Cita</h5>
+                
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="specialty">Especialidad *</label>
+                      <input type="text" class="form-control" id="specialty" name="specialty" value="Gastroenterología" disabled>
+                      <input type="hidden" id="specialty" name="specialty" value="gastroenterologia">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="doctor">Doctor *</label>
+                      <input type="text" class="form-control" id="doctor" name="doctor" value="Dr. Carlos Marinelli" disabled>
+                      <input type="hidden" id="doctor" name="doctor" value="dr-marinelli">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="appointmentDate">Fecha de la Cita *</label>
+                      <input type="date" class="form-control" id="appointmentDate" name="appointmentDate" required>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label for="appointmentTime">Hora de la Cita *</label>
+                      <select class="form-control" id="appointmentTime" name="appointmentTime" required>
+                        <option value="">Selecciona una hora</option>
+                        <option value="08:00">08:00</option>
+                        <option value="08:30">08:30</option>
+                        <option value="09:00">09:00</option>
+                        <option value="09:30">09:30</option>
+                        <option value="10:00">10:00</option>
+                        <option value="10:30">10:30</option>
+                        <option value="11:00">11:00</option>
+                        <option value="14:00">14:00</option>
+                        <option value="14:30">14:30</option>
+                        <option value="15:00">15:00</option>
+                        <option value="15:30">15:30</option>
+                        <option value="16:00">16:00</option>
+                        <option value="16:30">16:30</option>
+                        <option value="17:00">17:00</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Additional Information -->
+              <div style="background: linear-gradient(135deg, rgba(13, 110, 253, 0.05) 0%, rgba(0, 168, 204, 0.05) 100%); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+                <h5 style="color: var(--dark-color); font-weight: 700; margin-bottom: 1.5rem;">Información Adicional</h5>
+                
+                <div class="form-group">
+                  <label for="symptoms">Síntomas o Motivo de la Consulta *</label>
+                  <textarea class="form-control" id="symptoms" name="symptoms" rows="4" placeholder="Describe brevemente los síntomas o el motivo de tu consulta" required></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label for="insurance">Seguro Médico (si aplica)</label>
+                  <input type="text" class="form-control" id="insurance" name="insurance" placeholder="Nombre del seguro">
+                </div>
+
+                <div class="form-group">
+                  <div style="display: flex; align-items: flex-start; gap: 0.5rem;">
+                    <input type="checkbox" id="terms2" name="terms" required style="margin-top: 0.3rem;">
+                    <label for="terms2" style="margin: 0; font-size: 0.9rem;">
+                      Acepto los términos y condiciones y autorizo el tratamiento de mis datos personales
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100" style="padding: 1rem; font-weight: 600; font-size: 1.1rem;">
+                <i class="fas fa-check-circle"></i> Confirmar Cita
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Notes -->
+  <section style="padding: 4rem 0;">
+    <div class="container-lg">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div style="background: linear-gradient(135deg, rgba(255, 107, 107, 0.05) 0%, rgba(255, 107, 107, 0.02) 100%); border-left: 5px solid #ff6b6b; padding: 2rem; border-radius: 8px;">
+            <h4 style="color: var(--dark-color); font-weight: 700; margin-bottom: 1rem;">
+              <i class="fas fa-info-circle" style="color: #ff6b6b; margin-right: 0.5rem;"></i>
+              Cosas Importantes a Saber
+            </h4>
+            <ul style="color: #666; padding-left: 1.5rem; margin: 0;">
+              <li style="margin-bottom: 0.8rem;">Por favor, llega <strong>15 minutos antes</strong> de tu cita programada</li>
+              <li style="margin-bottom: 0.8rem;">Trae tu <strong>cédula o pasaporte</strong> y cualquier documentación médica relevante</li>
+              <li style="margin-bottom: 0.8rem;">Si necesitas <strong>cancelar o reprogramar</strong>, hazlo con <strong>24 horas de anticipación</strong></li>
+              <li style="margin-bottom: 0.8rem;">Completa un <strong>formulario de antecedentes médicos</strong> al llegar</li>
+              <li>Para <strong>emergencias</strong>, llama al teléfono de emergencia 24/7</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container-lg">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3><i class="fas fa-heartbeat"></i> Instituto Marinelli</h3>
+          <p>Dedicados a proporcionar servicios médicos de calidad superior.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Enlaces</h3>
+          <a href="index.html">Inicio</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="especialidades.html">Especialidades</a>
+          <a href="doctores.html">Doctores</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> info@marinelli.com</p>
+          <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123</p>
+        </div>
+        <div class="footer-section">
+          <h3>Horarios</h3>
+          <p>Lun-Vie: 8:00 - 18:00</p>
+          <p>Sábado: 9:00 - 14:00</p>
+          <p>Emergencias: 24/7</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Instituto Médico Marinelli. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/1555123467" class="whatsapp-float" target="_blank" title="Contáctanos por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    // Validar que la fecha no sea en el pasado
+    const dateInput = document.getElementById('appointmentDate');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+
+    // Validar que la fecha de nacimiento sea válida
+    const birthInput = document.getElementById('apptDate');
+    birthInput.max = today;
+  </script>
+</body>
+
+</html>
